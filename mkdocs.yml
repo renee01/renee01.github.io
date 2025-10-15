@@ -1,0 +1,7 @@
+site_name: Zhanghongyu的博客
+site_author: 'Zhanghongyu'
+copyright: 'Copyright 2025 PACMAN Lab, Department of Computer Science and Technology, Tsinghua University. All Rights Reserved.'
+
+theme: 
+  name: 'material'
+  language: 'zh'
